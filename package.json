@@ -1,0 +1,21 @@
+{
+  "name": "duabanti-cli-sandramensah",
+  "version": "1.0.0",
+  "description": "A Node.js command-line tool for Week 11 of DuabaNti’s JavaScript assignment.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mensahsandra/duabanti-cli-sandramensah.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/mensahsandra/duabanti-cli-sandramensah/issues"
+  },
+  "homepage": "https://github.com/mensahsandra/duabanti-cli-sandramensah#readme"
+}
